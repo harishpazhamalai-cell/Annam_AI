@@ -9,7 +9,7 @@ const DEMO_ACCOUNTS = [
   { label: 'NGO (Approved)', email: 'ngo@annamai.org', role: 'ngo' },
   { label: 'NGO (Pending)', email: 'pending.ngo@annamai.org', role: 'ngo' },
   { label: 'Volunteer', email: 'volunteer@annamai.org', role: 'volunteer' },
-  { label: 'Admin', email: 'admin@annamai.org', role: 'admin' },
+  { label: 'Admin (Harish)', email: 'harish@annamai.org', role: 'admin' },
 ];
 
 export const LoginPage: React.FC = () => {
@@ -46,9 +46,9 @@ export const LoginPage: React.FC = () => {
     }
   };
 
-  const quickFill = (demoEmail: string) => {
+  const quickFill = (demoEmail: string, demoRole: string) => {
     setEmail(demoEmail);
-    setPassword('Password@123');
+    setPassword(demoRole === 'admin' ? '' : 'Password@123');
     setError('');
   };
 
@@ -190,7 +190,7 @@ export const LoginPage: React.FC = () => {
               <button
                 key={acc.email}
                 type="button"
-                onClick={() => quickFill(acc.email)}
+                onClick={() => quickFill(acc.email, acc.role)}
                 className="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-emerald-50 hover:border-emerald-300 text-[11px] font-medium text-slate-700 transition-colors"
               >
                 {acc.label}

@@ -130,7 +130,7 @@ async def seed_initial_data() -> None:
         },
         {
             "_id": admin_id,
-            "full_name": "Harish Pazhamalai",
+            "full_name": "Harish",
             "email": "harish@annamai.org",
             "password_hash": hash_password("harish0404"),
             "phone": "+91 9342891834",
