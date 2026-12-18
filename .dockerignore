@@ -1,0 +1,15 @@
+.git
+.gitignore
+frontend
+docs
+**/.venv
+**/__pycache__
+**/*.pyc
+**/*.docx
+**/*.pdf
+.env
+**/.env
+backend/data
+backend/logs
+backend/uploads
+backend/.pytest_cache
