@@ -50,10 +50,16 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+_frontend_origins = [
+    origin.strip().rstrip("/")
+    for origin in settings.FRONTEND_URL.split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        settings.FRONTEND_URL,
+        *_frontend_origins,
         "http://localhost:5173",
         "http://127.0.0.1:5173",
     ],
