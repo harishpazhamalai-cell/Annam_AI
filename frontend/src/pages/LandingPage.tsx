@@ -394,7 +394,7 @@ export const LandingPage: React.FC = () => {
             </p>
           </div>
           <div className="text-xs text-slate-500 space-y-1">
-            <p>Contact: hello@annamai.org • Chennai &amp; Pan-India Pilot</p>
+            <p>Contact: Founder Harish • harishpazhamalai@gmail.com • Chennai &amp; Pan-India Pilot</p>
             <p>Privacy &amp; Terms: Private addresses masked until assignment confirmation.</p>
           </div>
         </div>
