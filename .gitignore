@@ -1,0 +1,25 @@
+# Dependencies & virtualenvs
+node_modules/
+frontend/node_modules/
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build outputs
+dist/
+frontend/dist/
+
+# Environment secrets & local runtime data
+.env
+backend/.env
+frontend/.env
+backend/uploads/
+backend/data/
+backend/logs/
+*.log
+
+# Native mobile build artifacts (optional to ignore gradle cache)
+frontend/android/.gradle/
+frontend/android/app/build/
